@@ -16,7 +16,7 @@ A comprehensive management system designed for Course Representatives to efficie
 
 ### Frontend
 - **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
-- **Library**: [React 18](https://reactjs.org/)
+- **Library**: [React 18](https://react.dev/)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/)
 - **Components**: [Radix UI](https://www.radix-ui.com/) (Shadcn UI primitives)
 - **Icons**: [Lucide React](https://lucide.dev/)
